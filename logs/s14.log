@@ -1,0 +1,7 @@
+flow counts: {'total': 4650, 'pts': 46, 'hemi': 92, 'traj': 276, 'short': 1847, 'clip': 3333, 'masked': 5, 's1': 4645, 'few': 174, 'cens': 1, 's3': 4470}
+step-1 groups: {'outside': 3112, 'STN': 1439, 'class2_ventral': 94}
+step-3/5 groups: {'outside': 2960, 'STN': 1416, 'class2_ventral': 94}
+example trajectory P46_RIGHT_Anterior outside rec 4604 STN rec 4605
+outside: global q 1.210  residual q 1.100  shuffled residual q 1.220
+STN: global q 1.480  residual q 1.280  shuffled residual q 1.500
+done

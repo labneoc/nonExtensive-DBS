@@ -1,0 +1,87 @@
+trajectories with an uninterrupted STN: 251  recordings 4219  patients 46
+
+(1) LMM profiles written: s04_profiles.csv
+var             lNRMS     lP     lT   lmua  qglob   qres
+ref     rel_mm                                          
+rel_in  -6     -0.009  1.603  0.859  1.251  1.479  1.107
+        -5      0.021  1.666  0.875  1.321  1.534  1.109
+        -4      0.011  1.646  0.863  1.310  1.521  1.109
+        -3      0.020  1.663  0.864  1.285  1.511  1.098
+        -2      0.024  1.680  0.822  1.260  1.498  1.135
+        -1      0.032  1.701  0.799  1.189  1.450  1.140
+         0      0.171  1.982  0.590  1.354  1.508  1.263
+         1      0.243  2.122  0.548  1.382  1.507  1.283
+         2      0.260  2.155  0.556  1.379  1.514  1.287
+         3      0.246  2.130  0.586  1.357  1.503  1.266
+rel_out -3      0.237  2.112  0.583  1.350  1.498  1.259
+        -2      0.249  2.137  0.568  1.355  1.507  1.277
+        -1      0.251  2.141  0.541  1.391  1.531  1.315
+         0      0.218  2.070  0.572  1.401  1.530  1.301
+         1      0.123  1.872  0.664  1.382  1.539  1.211
+         2      0.093  1.805  0.664  1.340  1.531  1.242
+         3      0.089  1.792  0.642  1.352  1.540  1.274
+         4      0.076  1.754  0.663  1.334  1.528  1.239
+         5      0.074  1.746  0.689  1.306  1.478  1.201
+
+sign of STN - outside per variable: {'lNRMS': 1.0, 'lP': 1.0, 'lmua': 1.0, 'qglob': 1.0, 'qres': 1.0, 'lT': -1.0}
+
+(2) border fits: total 2616  kept (R2>=0.5, step>0.5 SD): 1308
+                n  d0_med  width_med  step_med
+border var                                    
+entry  lNRMS  184  -0.327      0.254     2.098
+       lP     191  -0.327      0.256     2.089
+       lT     179  -0.897      0.050     1.936
+       lmua    45  -1.053      0.050     1.806
+       qglob   37  -0.585      0.050     1.961
+       qres   161  -0.120      0.050     2.010
+exit   lNRMS  146   0.495      0.274     2.158
+       lP     149   0.512      0.271     2.161
+       lT      76   1.023      0.050     2.118
+       lmua    53   1.133      0.053     2.247
+       qglob   40   0.470      0.050     2.148
+       qres    47   0.148      0.050     1.889
+  fraction of trajectories with a usable border fit, by variable:
+var     lNRMS     lP     lT   lmua  qglob   qres
+border                                          
+entry   0.745  0.773  0.725  0.182  0.150  0.652
+exit    0.772  0.788  0.402  0.280  0.212  0.249
+
+Paired vs NRMS within trajectory (LMM, patient random intercept). d0: negative = earlier (dorsal) / width: negative = sharper
+border   var quantity  n_traj  n_pat  diff_vs_NRMS      lo      hi      p
+ entry    lP    d0_mm     180     46       -0.1373 -0.2487 -0.0258 0.0158
+ entry    lP width_mm     180     46       -0.0052 -0.0677  0.0573 0.8699
+ entry  lmua    d0_mm      45     27       -0.7466 -1.3080 -0.1852 0.0091
+ entry  lmua width_mm      45     27       -0.5275 -0.8964 -0.1586 0.0051
+ entry qglob    d0_mm      36     22        0.0275 -0.6063  0.6613 0.9322
+ entry qglob width_mm      36     22       -0.4290 -0.7318 -0.1262 0.0055
+ entry  qres    d0_mm     131     45        0.3668  0.0025  0.7312 0.0484
+ entry  qres width_mm     131     45       -0.2279 -0.4299 -0.0259 0.0270
+ entry    lT    d0_mm     140     45       -0.6618 -0.9974 -0.3261 0.0001
+ entry    lT width_mm     140     45       -0.2110 -0.4163 -0.0056 0.0440
+  exit    lP    d0_mm     143     46        0.0050 -0.1266  0.1365 0.9410
+  exit    lP width_mm     143     46       -0.0226 -0.0782  0.0331 0.4271
+  exit  lmua    d0_mm      48     35        0.1012 -0.4974  0.6998 0.7404
+  exit  lmua width_mm      48     35       -0.1222 -0.3018  0.0575 0.1825
+  exit qglob    d0_mm      33     27        0.3834 -0.3613  1.1281 0.3129
+  exit qglob width_mm      33     27       -0.4096 -0.8284  0.0092 0.0553
+  exit  qres    d0_mm      39     26       -0.4103 -0.9704  0.1498 0.1511
+  exit  qres width_mm      39     26       -0.3827 -0.7301 -0.0353 0.0309
+  exit    lT    d0_mm      65     35        0.6653  0.2013  1.1292 0.0049
+  exit    lT width_mm      65     35       -0.4660 -0.8626 -0.0694 0.0213
+
+(3) exit border by tissue below:
+                n     d0  width   step
+var   below                           
+lNRMS class0  101  0.874  0.304  2.181
+      class2   45  0.175  0.052  1.970
+lP    class0  102  0.661  0.318  2.199
+      class2   47  0.244  0.052  1.975
+lT    class0   61  0.951  0.050  2.087
+      class2   15  1.380  0.268  2.163
+lmua  class0   40  0.849  0.052  2.155
+      class2   13  1.965  0.670  2.519
+qglob class0   29  0.303  0.050  1.786
+      class2   11  2.036  0.050  2.214
+qres  class0   38  0.248  0.050  1.870
+      class2    9 -0.065  0.050  1.927
+done

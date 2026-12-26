@@ -1,0 +1,7 @@
+features,AUC,gain_vs_power_mua,lo,hi
+power+mua,0.8778,0,0,0
+power+mua+T,0.9222,0.0445,0.03459,0.05489
+power+mua+T_B,0.8909,0.01307,0.008239,0.01827
+power+mua+dT,0.9255,0.04771,0.03784,0.05851
+power+mua+burst stats,0.914,0.03607,0.02701,0.04585
+power+mua+burst stats+T,0.9242,0.0463,0.03626,0.05718

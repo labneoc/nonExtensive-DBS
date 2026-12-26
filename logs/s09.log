@@ -1,0 +1,30 @@
+half-mm trajectories with STN: 17  patients 4
+recordings: 372  depth steps in these trajectories (mm): [0.5, 1.0]
+        n  d0_med  width_med
+var                         
+lNRMS  12  -0.461      0.050
+lP     12  -0.492      0.050
+lT     11  -0.611      0.050
+lmua    1  -0.703      0.149
+qres    8  -0.110      0.143
+  d0(lT) - d0(NRMS): median -0.100 mm [-0.384, +0.029], n=8 trajectories, 6 earlier / 2 later
+  d0(qres) - d0(NRMS): median -0.019 mm [-0.100, +0.332], n=5 trajectories, 3 earlier / 2 later
+  d0(lP) - d0(NRMS): median -0.012 mm [-0.040, -0.001], n=12 trajectories, 10 earlier / 2 later
+lmua too few
+
+0.5 mm profile around labelled entry (median within-trajectory z; lT sign-flipped):
+      lNRMS_z  lP_z  qres_z  lT_z  lmua_z   n
+bin                                          
+-4.0    -1.12 -1.20   -0.97 -1.26    0.34   9
+-3.5    -0.84 -0.86   -0.71 -0.81    0.80   9
+-3.0    -0.89 -1.00   -0.80 -0.59   -0.03  10
+-2.5    -0.60 -0.68   -0.79 -1.19   -0.07  10
+-2.0    -0.84 -0.89   -0.73 -0.63   -0.17  12
+-1.5    -0.54 -0.52   -0.82 -0.71    0.20  14
+-1.0    -0.58 -0.67   -0.57 -0.32   -0.47  16
+-0.5    -0.65 -0.65   -0.65 -0.50   -1.17  12
+ 0.0     0.70  0.75    0.26  0.77   -0.10  16
+ 0.5     1.03  0.92    0.35  0.70    0.27  13
+ 1.0     0.73  0.77   -0.20  0.52    0.05  15
+ 1.5     0.66  0.70    0.47  0.59    0.35  15
+ 2.0     0.68  0.77    0.16  0.74    0.14  17

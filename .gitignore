@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+tables/s01b_parts/
+*.npz

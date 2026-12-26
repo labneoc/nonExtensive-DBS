@@ -1,0 +1,18 @@
+recordings 4637 {'outside': 3105, 'STN': 1438, 'class2_ventral': 94}
+
+median by group and STN-vs-outside AUC (recording level, direction-free):
+  q_glob                                 {'STN': 1.52, 'class2_ventral': 1.615, 'outside': 1.5} AUC 0.528 (higher in STN)
+  q_res (50 ms)                          {'STN': 1.27, 'class2_ventral': 1.4, 'outside': 1.1} AUC 0.806 (higher in STN)
+  log10 T                                {'STN': 0.511, 'class2_ventral': 0.45, 'outside': 0.806} AUC 0.820 (lower in STN)
+  var log beta at T (noise-corrected)    {'STN': 0.524, 'class2_ventral': 0.678, 'outside': 0.453} AUC 0.546 (higher in STN)
+  var log beta at 4T (noise-corrected)   {'STN': 0.414, 'class2_ventral': 0.493, 'outside': 0.444} AUC 0.521 (lower in STN)
+
+Spearman correlations across recordings:
+  rho(q_glob, vlog_real_1T) = +0.884  n=4636
+  rho(q_glob, vlog_real_4T) = +0.844  n=4619
+  rho(q_glob, lT) = -0.240  n=4637
+  rho(q_res50, lT) = -0.922  n=4637
+  rho(q_res50, vlog_real_1T) = +0.402  n=4636
+  rho(vlog_real_1T, lT) = -0.285  n=4636
+  rho(q_glob, q_res50) = +0.354  n=4637
+done

@@ -1,0 +1,27 @@
+STN vs outside: 4376 recordings, 46 patients
+fraction with any saturation: STN 0.819, outside 0.706
+median log10 power, unsaturated vs saturated: STN 1.984 vs 2.170, outside 1.476 vs 1.765
+
+1. Saturation
+ (a) interaction STN x log10(1 + saturated samples), adjusted for log power and log MUA
+   y        -0.1753 [-0.2004, -0.1501] p=1.6e-42
+   lsat     +0.0303 [+0.0218, +0.0389] p=3.9e-12
+   y:lsat   -0.0175 [-0.0308, -0.0042] p=0.01
+ (b) STN effect on log T by saturation stratum
+   no saturation                                              n=1127  -0.1617 [-0.1996, -0.1237] p=6.6e-17
+   saturated, below median (46 samples)                       n=1635  -0.1763 [-0.2021, -0.1504] p=1.1e-40
+   saturated, above median                                    n=1614  -0.2373 [-0.2615, -0.2130] p=7.1e-82
+   all saturated                                              n=3249  -0.2129 [-0.2306, -0.1952] p=6.1e-123
+ (c) saturated recordings restricted to the power range of unsaturated recordings (per group, 5th-95th pct)
+   saturated, power-matched                                   n=2565  -0.1742 [-0.1958, -0.1525] p=4.2e-56
+ (d) unsaturated recordings by tertile of log power (STN effect)
+   tertile 2 (n STN 45)                                       n= 375  -0.1771 [-0.2466, -0.1076] p=5.8e-07
+   tertile 3 (n STN 207)                                      n= 376  -0.1416 [-0.1924, -0.0908] p=4.7e-08
+ (e) all recordings, STN effect with log power x STN interaction (does the contrast grow with power?)
+   y        -0.0592 [-0.1500, +0.0316] p=0.2
+   y:lP     -0.0726 [-0.1174, -0.0278] p=0.0015
+
+2. Bilateral agreement of adjusted log T: inside vs outside the STN
+   patients with both sides in both groups: 46
+   rho STN 0.544, outside 0.128; difference +0.417 [+0.069, +0.746]; bootstrap fraction <= 0: 0.009
+done

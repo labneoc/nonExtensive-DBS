@@ -1,0 +1,277 @@
+  1/276 P01_LEFT_Medial done 90s  elapsed 97s
+  2/276 P02_LEFT_Anterior done 92s  elapsed 99s
+  3/276 P02_LEFT_Central done 92s  elapsed 100s
+  4/276 P01_RIGHT_Medial done 95s  elapsed 102s
+  5/276 P01_RIGHT_Central done 98s  elapsed 105s
+  6/276 P01_RIGHT_Anterior done 101s  elapsed 108s
+  7/276 P01_LEFT_Anterior done 102s  elapsed 109s
+  8/276 P01_LEFT_Central done 103s  elapsed 109s
+  9/276 P02_LEFT_Medial done 93s  elapsed 189s
+ 10/276 P03_LEFT_Anterior done 99s  elapsed 204s
+ 11/276 P02_RIGHT_Central done 106s  elapsed 205s
+ 12/276 P03_RIGHT_Anterior done 96s  elapsed 205s
+ 13/276 P02_RIGHT_Anterior done 107s  elapsed 206s
+ 14/276 P02_RIGHT_Medial done 105s  elapsed 206s
+ 15/276 P03_LEFT_Central done 100s  elapsed 208s
+ 16/276 P03_LEFT_Medial done 102s  elapsed 211s
+ 17/276 P04_LEFT_Anterior done 61s  elapsed 266s
+ 18/276 P04_LEFT_Central done 62s  elapsed 267s
+ 19/276 P04_LEFT_Lateral done 62s  elapsed 268s
+ 20/276 P03_RIGHT_Central done 84s  elapsed 273s
+ 21/276 P03_RIGHT_Medial done 86s  elapsed 290s
+ 22/276 P04_RIGHT_Anterior done 86s  elapsed 292s
+ 23/276 P04_RIGHT_Central done 86s  elapsed 294s
+ 24/276 P04_RIGHT_Medial done 85s  elapsed 296s
+ 25/276 P05_LEFT_Anterior done 92s  elapsed 358s
+ 26/276 P05_LEFT_Lateral done 91s  elapsed 359s
+ 27/276 P05_LEFT_Central done 95s  elapsed 362s
+ 28/276 P05_RIGHT_Anterior done 92s  elapsed 366s
+ 29/276 P05_RIGHT_Central done 96s  elapsed 386s
+ 30/276 P05_RIGHT_Lateral done 94s  elapsed 386s
+ 31/276 P07_LEFT_Central cached 0s  elapsed 386s
+ 32/276 P06_LEFT_Anterior done 100s  elapsed 393s
+ 33/276 P06_LEFT_Central done 98s  elapsed 394s
+ 34/276 P06_RIGHT_Anterior done 92s  elapsed 451s
+ 35/276 P06_RIGHT_Central done 94s  elapsed 456s
+ 36/276 P06_LEFT_Medial done 99s  elapsed 457s
+ 37/276 P06_RIGHT_Medial done 96s  elapsed 462s
+ 38/276 P07_LEFT_Anterior done 94s  elapsed 480s
+ 39/276 P07_LEFT_Medial done 97s  elapsed 483s
+ 40/276 P07_RIGHT_Anterior done 97s  elapsed 490s
+ 41/276 P07_RIGHT_Central done 97s  elapsed 492s
+ 42/276 P08_LEFT_Anterior done 79s  elapsed 535s
+ 43/276 P08_LEFT_Central done 80s  elapsed 536s
+ 44/276 P07_RIGHT_Medial done 89s  elapsed 539s
+ 45/276 P08_LEFT_Medial done 78s  elapsed 540s
+ 46/276 P08_RIGHT_Anterior done 83s  elapsed 563s
+ 47/276 P08_RIGHT_Central done 83s  elapsed 567s
+ 48/276 P08_RIGHT_Medial done 84s  elapsed 574s
+ 49/276 P09_LEFT_Anterior done 86s  elapsed 578s
+ 50/276 P09_LEFT_Medial done 85s  elapsed 621s
+ 51/276 P09_LEFT_Central done 90s  elapsed 625s
+ 52/276 P09_RIGHT_Anterior done 88s  elapsed 628s
+ 53/276 P09_RIGHT_Central done 88s  elapsed 628s
+ 54/276 P09_RIGHT_Medial done 92s  elapsed 655s
+ 55/276 P10_LEFT_Anterior done 91s  elapsed 657s
+ 56/276 P10_LEFT_Central done 84s  elapsed 658s
+ 57/276 P10_LEFT_Medial done 91s  elapsed 669s
+ 58/276 P10_RIGHT_Central done 90s  elapsed 714s
+ 59/276 P10_RIGHT_Anterior done 94s  elapsed 716s
+ 60/276 P11_LEFT_Anterior done 92s  elapsed 720s
+ 61/276 P10_RIGHT_Medial done 92s  elapsed 720s
+ 62/276 P11_RIGHT_Central done 68s  elapsed 736s
+ 63/276 P11_RIGHT_Anterior done 80s  elapsed 738s
+ 64/276 P11_LEFT_Central done 84s  elapsed 739s
+ 65/276 P11_LEFT_Medial done 83s  elapsed 740s
+ 66/276 P12_LEFT_Anterior done 72s  elapsed 788s
+ 67/276 P11_RIGHT_Medial done 74s  elapsed 789s
+ 68/276 P12_LEFT_Central done 73s  elapsed 793s
+ 69/276 P12_LEFT_Medial done 74s  elapsed 794s
+ 70/276 P12_RIGHT_Anterior done 64s  elapsed 800s
+ 71/276 P12_RIGHT_Central done 64s  elapsed 802s
+ 72/276 P12_RIGHT_Medial done 64s  elapsed 802s
+ 73/276 P13_LEFT_Anterior done 109s  elapsed 849s
+ 74/276 P14_LEFT_Anterior done 75s  elapsed 877s
+ 75/276 P14_LEFT_Central done 77s  elapsed 879s
+ 76/276 P13_RIGHT_Central done 91s  elapsed 886s
+ 77/276 P13_RIGHT_Anterior done 93s  elapsed 886s
+ 78/276 P13_RIGHT_Lateral done 88s  elapsed 889s
+ 79/276 P13_LEFT_Lateral done 106s  elapsed 895s
+ 80/276 P13_LEFT_Central done 109s  elapsed 897s
+ 81/276 P14_LEFT_Medial done 75s  elapsed 924s
+ 82/276 P15_LEFT_Anterior done 67s  elapsed 953s
+ 83/276 P15_LEFT_Central done 66s  elapsed 955s
+ 84/276 P14_RIGHT_Central done 76s  elapsed 956s
+ 85/276 P14_RIGHT_Anterior done 80s  elapsed 957s
+ 86/276 P15_LEFT_Medial done 65s  elapsed 960s
+ 87/276 P14_RIGHT_Medial done 75s  elapsed 961s
+ 88/276 P15_RIGHT_Anterior done 65s  elapsed 961s
+ 89/276 P15_RIGHT_Central done 66s  elapsed 989s
+ 90/276 P15_RIGHT_Medial done 66s  elapsed 1019s
+ 91/276 P16_LEFT_Anterior done 66s  elapsed 1021s
+ 92/276 P16_LEFT_Central done 67s  elapsed 1022s
+ 93/276 P16_LEFT_Medial done 66s  elapsed 1023s
+ 94/276 P16_RIGHT_Anterior done 71s  elapsed 1031s
+ 95/276 P16_RIGHT_Central done 72s  elapsed 1033s
+ 96/276 P16_RIGHT_Medial done 73s  elapsed 1034s
+ 97/276 P17_LEFT_Anterior done 70s  elapsed 1060s
+ 98/276 P17_RIGHT_Central done 54s  elapsed 1077s
+ 99/276 P17_RIGHT_Anterior done 56s  elapsed 1078s
+100/276 P17_RIGHT_Medial done 52s  elapsed 1084s
+101/276 P17_LEFT_Central done 72s  elapsed 1091s
+102/276 P17_LEFT_Medial done 75s  elapsed 1095s
+103/276 P18_LEFT_Anterior done 72s  elapsed 1106s
+104/276 P18_LEFT_Central done 73s  elapsed 1107s
+105/276 P18_LEFT_Medial done 75s  elapsed 1135s
+106/276 P18_RIGHT_Central done 64s  elapsed 1142s
+107/276 P18_RIGHT_Anterior done 66s  elapsed 1144s
+108/276 P18_RIGHT_Medial done 65s  elapsed 1149s
+109/276 P19_LEFT_Anterior done 77s  elapsed 1168s
+110/276 P19_LEFT_Central done 74s  elapsed 1170s
+111/276 P19_RIGHT_Anterior done 72s  elapsed 1180s
+112/276 P19_LEFT_Medial done 76s  elapsed 1182s
+113/276 P19_RIGHT_Central done 75s  elapsed 1209s
+114/276 P19_RIGHT_Medial done 72s  elapsed 1214s
+115/276 P20_LEFT_Anterior done 71s  elapsed 1214s
+116/276 P20_LEFT_Central done 70s  elapsed 1219s
+117/276 P20_RIGHT_Anterior done 70s  elapsed 1240s
+118/276 P20_LEFT_Medial done 72s  elapsed 1240s
+119/276 P20_RIGHT_Central done 71s  elapsed 1251s
+120/276 P20_RIGHT_Medial done 72s  elapsed 1254s
+121/276 P21_LEFT_Anterior done 72s  elapsed 1281s
+122/276 P21_LEFT_Central done 71s  elapsed 1286s
+123/276 P21_LEFT_Medial done 72s  elapsed 1286s
+124/276 P21_RIGHT_Anterior done 73s  elapsed 1292s
+125/276 P21_RIGHT_Medial done 69s  elapsed 1309s
+126/276 P21_RIGHT_Central done 76s  elapsed 1316s
+127/276 P22_LEFT_Anterior done 72s  elapsed 1323s
+128/276 P22_LEFT_Central done 75s  elapsed 1329s
+129/276 P22_RIGHT_Central done 66s  elapsed 1352s
+130/276 P22_RIGHT_Anterior done 67s  elapsed 1353s
+131/276 P22_LEFT_Medial done 73s  elapsed 1354s
+132/276 P22_RIGHT_Medial done 64s  elapsed 1356s
+133/276 P23_LEFT_Anterior done 65s  elapsed 1373s
+134/276 P23_LEFT_Central done 65s  elapsed 1381s
+135/276 P23_LEFT_Medial done 65s  elapsed 1388s
+136/276 P23_RIGHT_Anterior done 70s  elapsed 1399s
+137/276 P23_RIGHT_Medial done 68s  elapsed 1421s
+138/276 P23_RIGHT_Central done 73s  elapsed 1425s
+139/276 P24_LEFT_Central done 79s  elapsed 1435s
+140/276 P24_LEFT_Anterior done 81s  elapsed 1436s
+141/276 P24_LEFT_Medial done 83s  elapsed 1456s
+142/276 P24_RIGHT_Anterior done 79s  elapsed 1460s
+143/276 P24_RIGHT_Central done 75s  elapsed 1463s
+144/276 P24_RIGHT_Medial done 79s  elapsed 1478s
+145/276 P25_LEFT_Anterior done 75s  elapsed 1496s
+146/276 P25_LEFT_Central done 76s  elapsed 1501s
+147/276 P25_LEFT_Medial done 74s  elapsed 1509s
+148/276 P25_RIGHT_Anterior done 79s  elapsed 1515s
+149/276 P26_LEFT_Anterior done 59s  elapsed 1522s
+150/276 P25_RIGHT_Central done 73s  elapsed 1529s
+151/276 P25_RIGHT_Medial done 74s  elapsed 1534s
+152/276 P26_LEFT_Central done 61s  elapsed 1539s
+153/276 P26_LEFT_Medial done 65s  elapsed 1561s
+154/276 P26_RIGHT_Anterior done 69s  elapsed 1570s
+155/276 P26_RIGHT_Central done 73s  elapsed 1582s
+156/276 P27_LEFT_Anterior done 62s  elapsed 1584s
+157/276 P26_RIGHT_Medial done 70s  elapsed 1584s
+158/276 P27_LEFT_Central done 60s  elapsed 1589s
+159/276 P27_LEFT_Medial done 63s  elapsed 1597s
+160/276 P27_RIGHT_Anterior done 64s  elapsed 1603s
+161/276 P27_RIGHT_Central done 60s  elapsed 1621s
+162/276 P27_RIGHT_Medial done 61s  elapsed 1631s
+163/276 P28_LEFT_Anterior done 65s  elapsed 1647s
+164/276 P28_LEFT_Medial done 64s  elapsed 1648s
+165/276 P28_LEFT_Central done 67s  elapsed 1651s
+166/276 P28_RIGHT_Anterior done 61s  elapsed 1651s
+167/276 P28_RIGHT_Central done 62s  elapsed 1659s
+168/276 P28_RIGHT_Medial done 63s  elapsed 1666s
+169/276 P29_LEFT_Anterior done 57s  elapsed 1678s
+170/276 P29_LEFT_Central done 56s  elapsed 1688s
+171/276 P29_RIGHT_Anterior done 54s  elapsed 1702s
+172/276 P29_RIGHT_Medial done 53s  elapsed 1704s
+173/276 P29_RIGHT_Central done 54s  elapsed 1704s
+174/276 P29_LEFT_Medial done 59s  elapsed 1706s
+175/276 P30_LEFT_Anterior done 52s  elapsed 1712s
+176/276 P30_LEFT_Central done 52s  elapsed 1718s
+177/276 P30_LEFT_Medial done 54s  elapsed 1731s
+178/276 P30_RIGHT_Anterior done 67s  elapsed 1755s
+179/276 P31_LEFT_Anterior done 56s  elapsed 1761s
+180/276 P31_LEFT_Central done 55s  elapsed 1761s
+181/276 P30_RIGHT_Central done 64s  elapsed 1766s
+182/276 P31_LEFT_Medial done 55s  elapsed 1767s
+183/276 P30_RIGHT_Medial done 67s  elapsed 1771s
+184/276 P31_RIGHT_Anterior done 57s  elapsed 1775s
+185/276 P31_RIGHT_Central done 58s  elapsed 1789s
+186/276 P31_RIGHT_Medial done 53s  elapsed 1808s
+187/276 P32_RIGHT_Anterior done 48s  elapsed 1815s
+188/276 P32_RIGHT_Central done 49s  elapsed 1820s
+189/276 P32_LEFT_Central done 61s  elapsed 1822s
+190/276 P32_RIGHT_Medial done 48s  elapsed 1823s
+191/276 P32_LEFT_Anterior done 63s  elapsed 1824s
+192/276 P32_LEFT_Medial done 62s  elapsed 1828s
+193/276 P33_LEFT_Anterior done 65s  elapsed 1854s
+194/276 P33_LEFT_Central done 66s  elapsed 1875s
+195/276 P33_LEFT_Medial done 66s  elapsed 1880s
+196/276 P34_LEFT_Anterior done 62s  elapsed 1886s
+197/276 P34_LEFT_Central done 62s  elapsed 1890s
+198/276 P33_RIGHT_Anterior done 71s  elapsed 1891s
+199/276 P33_RIGHT_Central done 75s  elapsed 1897s
+200/276 P33_RIGHT_Medial done 75s  elapsed 1898s
+201/276 P34_LEFT_Medial done 60s  elapsed 1914s
+202/276 P34_RIGHT_Anterior done 62s  elapsed 1937s
+203/276 P34_RIGHT_Central done 61s  elapsed 1941s
+204/276 P34_RIGHT_Medial done 60s  elapsed 1947s
+205/276 P35_LEFT_Central done 61s  elapsed 1952s
+206/276 P35_LEFT_Anterior done 63s  elapsed 1954s
+207/276 P35_LEFT_Medial done 65s  elapsed 1962s
+208/276 P35_RIGHT_Anterior done 67s  elapsed 1964s
+209/276 P35_RIGHT_Central done 71s  elapsed 1985s
+210/276 P35_RIGHT_Medial done 69s  elapsed 2006s
+211/276 P36_LEFT_Anterior done 74s  elapsed 2016s
+212/276 P36_LEFT_Central done 75s  elapsed 2022s
+213/276 P36_LEFT_Medial done 77s  elapsed 2029s
+214/276 P36_RIGHT_Anterior done 77s  elapsed 2031s
+215/276 P36_RIGHT_Medial done 70s  elapsed 2034s
+216/276 P36_RIGHT_Central done 77s  elapsed 2038s
+217/276 P37_LEFT_Anterior done 100s  elapsed 2086s
+218/276 P38_LEFT_Anterior done 73s  elapsed 2107s
+219/276 P37_LEFT_Central done 105s  elapsed 2111s
+220/276 P38_LEFT_Central done 75s  elapsed 2113s
+221/276 P37_LEFT_Lateral done 101s  elapsed 2116s
+222/276 P37_RIGHT_Anterior done 121s  elapsed 2143s
+223/276 P37_RIGHT_Central done 122s  elapsed 2152s
+224/276 P37_RIGHT_Lateral done 122s  elapsed 2153s
+225/276 P38_LEFT_Medial done 76s  elapsed 2161s
+226/276 P38_RIGHT_Anterior done 65s  elapsed 2172s
+227/276 P38_RIGHT_Central done 67s  elapsed 2178s
+228/276 P38_RIGHT_Medial done 65s  elapsed 2178s
+229/276 P39_LEFT_Anterior done 81s  elapsed 2197s
+230/276 P39_LEFT_Central done 83s  elapsed 2226s
+231/276 P39_RIGHT_Anterior done 78s  elapsed 2230s
+232/276 P39_LEFT_Medial done 80s  elapsed 2232s
+233/276 P39_RIGHT_Central done 77s  elapsed 2239s
+234/276 P39_RIGHT_Medial done 77s  elapsed 2249s
+235/276 P40_LEFT_Central done 73s  elapsed 2251s
+236/276 P40_LEFT_Anterior done 73s  elapsed 2251s
+237/276 P40_LEFT_Medial done 72s  elapsed 2270s
+238/276 P40_RIGHT_Anterior done 72s  elapsed 2298s
+239/276 P40_RIGHT_Central done 71s  elapsed 2301s
+240/276 P40_RIGHT_Medial done 72s  elapsed 2304s
+241/276 P41_LEFT_Anterior done 69s  elapsed 2308s
+242/276 P41_LEFT_Medial done 72s  elapsed 2323s
+243/276 P41_LEFT_Central done 76s  elapsed 2324s
+244/276 P41_RIGHT_Anterior done 75s  elapsed 2326s
+245/276 P41_RIGHT_Central done 76s  elapsed 2346s
+246/276 P42_LEFT_Anterior done 71s  elapsed 2372s
+247/276 P41_RIGHT_Medial done 75s  elapsed 2373s
+248/276 P42_LEFT_Central done 71s  elapsed 2374s
+249/276 P42_LEFT_Medial done 70s  elapsed 2377s
+250/276 P42_RIGHT_Central done 73s  elapsed 2398s
+251/276 P42_RIGHT_Anterior done 77s  elapsed 2400s
+252/276 P42_RIGHT_Medial done 77s  elapsed 2404s
+253/276 P43_LEFT_Anterior done 74s  elapsed 2419s
+254/276 P43_LEFT_Medial done 74s  elapsed 2447s
+255/276 P43_LEFT_Central done 76s  elapsed 2448s
+256/276 P43_RIGHT_Anterior done 78s  elapsed 2453s
+257/276 P43_RIGHT_Central done 79s  elapsed 2456s
+258/276 P43_RIGHT_Medial done 77s  elapsed 2475s
+259/276 P44_LEFT_Anterior done 78s  elapsed 2478s
+260/276 P44_LEFT_Central done 77s  elapsed 2481s
+261/276 P44_LEFT_Medial done 79s  elapsed 2498s
+262/276 P44_RIGHT_Anterior done 74s  elapsed 2522s
+263/276 P44_RIGHT_Central done 78s  elapsed 2526s
+264/276 P44_RIGHT_Medial done 74s  elapsed 2527s
+265/276 P45_LEFT_Anterior done 91s  elapsed 2547s
+266/276 P45_LEFT_Central done 90s  elapsed 2564s
+267/276 P45_LEFT_Lateral done 89s  elapsed 2567s
+268/276 P45_RIGHT_Anterior done 95s  elapsed 2576s
+269/276 P45_RIGHT_Central done 95s  elapsed 2593s
+270/276 P46_LEFT_Central done 76s  elapsed 2603s
+271/276 P46_LEFT_Anterior done 78s  elapsed 2604s
+272/276 P45_RIGHT_Lateral done 87s  elapsed 2609s
+273/276 P46_LEFT_Medial done 68s  elapsed 2615s
+274/276 P46_RIGHT_Anterior done 62s  elapsed 2626s
+275/276 P46_RIGHT_Central done 61s  elapsed 2628s
+276/276 P46_RIGHT_Medial done 55s  elapsed 2631s
+wrote 4650 rows

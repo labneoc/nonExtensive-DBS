@@ -1,0 +1,63 @@
+spike-train set: 4470 ; with a valid surrogate T: 4468
+recordings with T, surrogate T and spike-train stats: 4468 {'outside': 2958, 'STN': 1416, 'class2_ventral': 94}
+
+1. Per-recording Poisson reference. Ratios as 10**median(log10 ratio) [patient-bootstrap 95% CI] (IQR):
+         group     ratio    n  median    lo    hi    q1    q3  frac_above1 patients_above1
+           STN T_obs/T_B 1416   1.125 1.096 1.153 1.052 1.268        0.972           46/46
+           STN T_obs/T_P 1416   0.835 0.804 0.866 0.711 0.984        0.236            4/46
+           STN   T_B/T_P 1416   0.733 0.718 0.746 0.650 0.803        0.003            0/46
+class2_ventral T_obs/T_B   94   1.092 1.072 1.126 1.039 1.179        0.989           32/32
+class2_ventral T_obs/T_P   94   0.796 0.770 0.830 0.705 0.920        0.160            4/32
+class2_ventral   T_B/T_P   94   0.740 0.700 0.762 0.633 0.806        0.011            0/32
+       outside T_obs/T_B 2958   1.587 1.495 1.680 1.209 2.351        0.991           46/46
+       outside T_obs/T_P 2958   1.313 1.219 1.403 0.945 2.036        0.703           40/46
+       outside   T_B/T_P 2958   0.831 0.822 0.839 0.740 0.895        0.019            0/46
+   median T (ms): obs {'STN': 3.22, 'class2_ventral': 2.82, 'outside': 6.14}  T_B {'STN': 2.78, 'class2_ventral': 2.52, 'outside': 3.31}  T_P {'STN': 3.86, 'class2_ventral': 3.57, 'outside': 4.14}
+   r(log T_obs, log T_B) = 0.605; r(log T_obs, log T_P) = 0.338
+   median detected rate (Hz): {'STN': 27.0, 'class2_ventral': 34.6, 'outside': 22.0}  amp/sigma: {'STN': 6.06, 'class2_ventral': 5.9, 'outside': 6.56}
+   LMM lT    ~ STN + log power + log MUA + (1|patient): STN -0.2040 [-0.2201,-0.1879] p=1.6e-136
+   LMM lT_B  ~ STN + log power + log MUA + (1|patient): STN -0.0225 [-0.0279,-0.0171] p=3.7e-16
+   LMM lT_P  ~ STN + log power + log MUA + (1|patient): STN -0.0052 [-0.0111,+0.0007] p=0.086
+   LMM dT    ~ STN + log power + log MUA + (1|patient): STN -0.1815 [-0.1947,-0.1684] p=3.6e-161
+
+2. Spike-train statistics, median by group:
+group                     STN  class2_ventral  outside
+rate                   26.960          34.637   22.008
+cv_isi                  2.730           2.622    4.142
+lv                      0.646           0.572    0.596
+burst_frac              0.581           0.539    0.786
+burst_rate              1.747           2.003    1.390
+burst_dur_ms           22.764          24.472   27.181
+fano10                  1.902           1.666    2.875
+fano50                  4.594           4.508    8.560
+fano200                 7.716          10.526   15.744
+count_acf_int_2_100ms   6.264           6.371   11.709
+amp_med_sigma           6.056           5.903    6.561
+
+3. LMM excess log10(T_obs/T_B) ~ standardised burst statistics + (1|patient):
+                         coef      lo      hi       p
+Intercept              0.1902  0.1831  0.1972  0.0000
+burst_frac             0.0315  0.0256  0.0375  0.0000
+fano50                 0.1161  0.1045  0.1277  0.0000
+cv_isi                 0.0407  0.0356  0.0458  0.0000
+count_acf_int_2_100ms -0.0267 -0.0378 -0.0155  0.0000
+Group Var              0.0355  0.0163  0.0546  0.0003
+
+4. Out-of-patient R2 for log10 T_BCS:
+                                  model  LOPO_R2
+Poisson-timing reference T_B (rescaled)    0.362
+                       rate + amplitude    0.181
+         rate + amplitude + burst stats    0.590
+                      T_B + burst stats    0.782
+                           power + rate    0.165
+
+5. STN vs outside, LOPO AUC: which part of T locates?
+               features    AUC  gain_vs_power_mua     lo     hi
+              power+mua 0.8778             0.0000 0.0000 0.0000
+            power+mua+T 0.9222             0.0445 0.0346 0.0549
+          power+mua+T_B 0.8909             0.0131 0.0082 0.0183
+           power+mua+dT 0.9255             0.0477 0.0378 0.0585
+  power+mua+burst stats 0.9140             0.0361 0.0270 0.0458
+power+mua+burst stats+T 0.9242             0.0463 0.0363 0.0572
+   LMM excess dT ~ STN + log power + log MUA: STN -0.1815 [-0.1947,-0.1684] p=3.6e-161
+done

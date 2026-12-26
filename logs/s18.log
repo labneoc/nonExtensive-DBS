@@ -1,0 +1,81 @@
+records 4470  patients 46  groups {'outside': 2960, 'STN': 1416, 'class2_ventral': 94}
+dropout-masked fraction > 0 in 0.062 of recordings (median among them 0.0009)
+
+A. Timescale separation (T_BCS vs relaxation time of the 300-3000 Hz signal)
+  tau (1/e of autocorrelation, ms), median [patient-bootstrap 95% CI]: outside 0.163 [0.159, 0.169] | STN 0.158 [0.155, 0.161] | class2_ventral 0.170 [0.165, 0.178]
+  tau (1/e of autocorrelation envelope, ms): outside 0.500 [0.417, 0.500] | STN 0.417 [0.417, 0.417] | class2_ventral 0.500 [0.458, 0.583]
+  T / tau: outside 36.6 [34.6, 38.4] | STN 20.2 [19.5, 20.7] | class2_ventral 16.8 [15.8, 18.3]
+  T / tau > 10 in 0.999 of recordings; minimum 6.7; T / tau_env > 5 in 0.856
+
+B. Distribution of the local inverse variance beta (noise-corrected cumulants of log beta)
+  window 1T: recordings with real log-variance >= sampling noise: 0.965 ({'outside': 0.959, 'STN': 0.977, 'class2_ventral': 0.968})
+    outside         n=2839  r median -4.630 [-5.058, -4.290]  fraction Gamma-like (r<-0.5) 0.990, lognormal-like (|r|<=0.5) 0.005, inverse-Gamma-like (r>0.5) 0.005
+    STN             n=1383  r median -2.561 [-2.747, -2.408]  fraction Gamma-like (r<-0.5) 0.968, lognormal-like (|r|<=0.5) 0.030, inverse-Gamma-like (r>0.5) 0.002
+    class2_ventral  n=  91  r median -2.097 [-2.304, -1.627]  fraction Gamma-like (r<-0.5) 0.967, lognormal-like (|r|<=0.5) 0.033, inverse-Gamma-like (r>0.5) 0.000
+  window 4T: recordings with real log-variance >= sampling noise: 0.993 ({'outside': 0.991, 'STN': 0.996, 'class2_ventral': 1.0})
+    outside         n=2934  r median -4.172 [-4.498, -3.866]  fraction Gamma-like (r<-0.5) 0.982, lognormal-like (|r|<=0.5) 0.012, inverse-Gamma-like (r>0.5) 0.006
+    STN             n=1410  r median -2.432 [-2.640, -2.256]  fraction Gamma-like (r<-0.5) 0.912, lognormal-like (|r|<=0.5) 0.076, inverse-Gamma-like (r>0.5) 0.012
+    class2_ventral  n=  94  r median -1.621 [-2.277, -1.333]  fraction Gamma-like (r<-0.5) 0.851, lognormal-like (|r|<=0.5) 0.106, inverse-Gamma-like (r>0.5) 0.043
+  raw-beta AIC winner at 4T (not noise-corrected; noise is itself Gamma-like): {'outside': {'gamma': 0.98, 'lognorm': 0.015, 'invgamma': 0.004}, 'STN': {'gamma': 0.912, 'lognorm': 0.076, 'invgamma': 0.013}, 'class2_ventral': {'gamma': 0.819, 'lognorm': 0.138, 'invgamma': 0.043}}
+
+C. q predicted from the distribution of beta at window T vs measured q_glob
+  qpred_gamma_1T: n=4469 r=0.844 rho=0.865 R2(identity)=0.097  q_glob - predicted, median: outside +0.170 [+0.150, +0.190] | STN +0.180 [+0.170, +0.190] | class2_ventral +0.235 [+0.170, +0.280]
+  qpred_lognorm_1T: n=4469 r=0.850 rho=0.865 R2(identity)=-0.174  q_glob - predicted, median: outside +0.210 [+0.180, +0.240] | STN +0.210 [+0.200, +0.230] | class2_ventral +0.270 [+0.220, +0.350]
+  qpred_gamma_4T: n=4468 r=0.798 rho=0.823 R2(identity)=-0.058  q_glob - predicted, median: outside +0.180 [+0.150, +0.200] | STN +0.220 [+0.210, +0.240] | class2_ventral +0.295 [+0.240, +0.340]
+  qpred_lognorm_4T: n=4468 r=0.802 rho=0.822 R2(identity)=-0.312  q_glob - predicted, median: outside +0.220 [+0.190, +0.240] | STN +0.250 [+0.240, +0.270] | class2_ventral +0.320 [+0.260, +0.390]
+  q from Gamma formula 1+2/(2k+1) (no estimator): outside 1.329 [1.300, 1.360] | STN 1.352 [1.329, 1.371] | class2_ventral 1.413 [1.372, 1.454]
+
+D. Residual q with windows matched to T (data minus Gaussian surrogate at the same window)
+  excess q_res, window 1T: outside 0.000 [0.000, 0.000] | STN 0.030 [0.020, 0.040] | class2_ventral 0.050 [0.030, 0.070]
+  q_res, window 1T: outside 1.010 [1.010, 1.010] | STN 1.040 [1.030, 1.050] | class2_ventral 1.060 [1.040, 1.080]
+  excess q_res, window 2T: outside 0.030 [0.030, 0.030] | STN 0.150 [0.140, 0.165] | class2_ventral 0.245 [0.190, 0.280]
+  q_res, window 2T: outside 1.040 [1.040, 1.040] | STN 1.160 [1.150, 1.170] | class2_ventral 1.255 [1.200, 1.290]
+  excess q_res, window 5ms: outside 0.000 [0.000, 0.000] | STN 0.120 [0.100, 0.130] | class2_ventral 0.220 [0.170, 0.265]
+  q_res, window 5ms: outside 1.010 [1.010, 1.010] | STN 1.130 [1.110, 1.140] | class2_ventral 1.230 [1.180, 1.280]
+  excess q_res, window 50ms: outside 0.090 [0.090, 0.100] | STN 0.260 [0.250, 0.280] | class2_ventral 0.390 [0.330, 0.450]
+  q_res, window 50ms: outside 1.100 [1.100, 1.110] | STN 1.270 [1.260, 1.290] | class2_ventral 1.400 [1.340, 1.450]
+  surrogate q_res at 1T, median by group: {'STN': 1.01, 'class2_ventral': 1.01, 'outside': 1.01}
+  n_eff = 2/(q_res-1)-1, window 1T: outside 199.0 [199.0, 199.0] | STN 49.0 [39.0, 65.7] | class2_ventral 32.3 [24.0, 49.0]
+  n_eff = 2/(q_res-1)-1, window 2T: outside 49.0 [49.0, 49.0] | STN 11.5 [10.1, 12.3] | class2_ventral 6.8 [5.9, 9.0]
+  STN effect, LMM (patient intercept), adjusted for log power and log MUA:
+    dq_1T   n=4376 unadjusted +0.0280 [+0.0261, +0.0298] | adjusted +0.0170 [+0.0147, +0.0194] p=2.7e-45  (adjusted / SD = +0.52)
+    dq_2T   n=4376 unadjusted +0.0986 [+0.0930, +0.1043] | adjusted +0.0658 [+0.0589, +0.0728] p=7.5e-77  (adjusted / SD = +0.65)
+    dq_5ms  n=4376 unadjusted +0.0992 [+0.0931, +0.1054] | adjusted +0.0710 [+0.0634, +0.0786] p=1.7e-74  (adjusted / SD = +0.65)
+    qres    n=4376 unadjusted +0.1491 [+0.1398, +0.1584] | adjusted +0.1080 [+0.0970, +0.1190] p=8.5e-83  (adjusted / SD = +0.66)
+    lT      n=4376 unadjusted -0.2394 [-0.2523, -0.2264] | adjusted -0.2038 [-0.2199, -0.1878] p=2.8e-136  (adjusted / SD = -0.86)
+    dq_1T adjusted also for log T: STN +0.0033 [+0.0011, +0.0056] p=0.0035; log T coefficient -0.0679
+    dq_2T adjusted also for log T: STN +0.0105 [+0.0048, +0.0163] p=0.00033; log T coefficient -0.2734
+  Spearman correlations among STN/outside recordings: dq_1T~lT -0.691, dq_2T~lT -0.855, qres~lT -0.914, dq_1T~qres +0.737, dq_2T~qres +0.925
+
+  LOPO AUC, STN vs outside (n=4376, 46 patients); gains with patient-bootstrap 95% CI:
+          features    AUC     lo     hi  gain_vs_power  lo_power  hi_power  gain_vs_power+mua  lo_power+mua  hi_power+mua  gain_vs_power+mua+T  lo_power+mua+T  hi_power+mua+T
+             power 0.8526 0.8286 0.8755         0.0000    0.0000    0.0000            -0.0253       -0.0338       -0.0161              -0.0696         -0.0860         -0.0550
+         power+mua 0.8779 0.8582 0.8968         0.0253    0.0161    0.0338             0.0000        0.0000        0.0000              -0.0443         -0.0564         -0.0332
+       power+mua+T 0.9222 0.9071 0.9359         0.0696    0.0550    0.0860             0.0443        0.0332        0.0564               0.0000          0.0000          0.0000
+  power+mua+qres50 0.9049 0.8867 0.9206         0.0523    0.0393    0.0652             0.0270        0.0196        0.0351              -0.0173         -0.0228         -0.0124
+  power+mua+qres1T 0.8922 0.8721 0.9111         0.0396    0.0279    0.0504             0.0143        0.0091        0.0198              -0.0300         -0.0401         -0.0210
+  power+mua+qres2T 0.9028 0.8843 0.9193         0.0502    0.0373    0.0627             0.0249        0.0176        0.0326              -0.0194         -0.0259         -0.0137
+ power+mua+qres5ms 0.9007 0.8821 0.9172         0.0481    0.0352    0.0603             0.0228        0.0162        0.0299              -0.0215         -0.0284         -0.0152
+power+mua+T+qres50 0.9222 0.9073 0.9359         0.0696    0.0550    0.0858             0.0443        0.0333        0.0562              -0.0000         -0.0006          0.0006
+power+mua+T+qres1T 0.9222 0.9073 0.9358         0.0697    0.0551    0.0860             0.0443        0.0333        0.0565               0.0000         -0.0005          0.0006
+power+mua+T+qres2T 0.9224 0.9075 0.9360         0.0698    0.0551    0.0860             0.0445        0.0336        0.0563               0.0002         -0.0005          0.0009
+
+  Left-right agreement of patient medians, adjusted for log power and log MUA within the group (Spearman, patient-bootstrap CI):
+  group      y  n   rho     lo    hi     p
+    STN   qres 46 0.594  0.344 0.751 0.000
+    STN     lT 46 0.544  0.307 0.705 0.000
+    STN  dq_1T 46 0.611  0.365 0.789 0.000
+    STN  dq_2T 46 0.703  0.494 0.829 0.000
+    STN dq_5ms 46 0.643  0.413 0.787 0.000
+outside   qres 46 0.354  0.091 0.592 0.016
+outside     lT 46 0.128 -0.184 0.438 0.398
+outside  dq_1T 46 0.479  0.204 0.693 0.001
+outside  dq_2T 46 0.318  0.008 0.589 0.032
+outside dq_5ms 46 0.362  0.059 0.623 0.013
+
+E. Original contrasts with nested random effects (patient intercept + trajectory variance component):
+    qres   STN adjusted +0.0965 [+0.0851, +0.1079] p=1.6e-61
+    lT     STN adjusted -0.1807 [-0.1968, -0.1646] p=8.8e-107
+    dq_2T  STN adjusted +0.0568 [+0.0496, +0.0640] p=2e-53
+
+written tables/s18_*.csv

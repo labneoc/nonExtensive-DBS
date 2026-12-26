@@ -1,0 +1,9 @@
+param,contrast,dlog10,lo,hi,ratio,p
+lam_on,outside - STN,0.1491,0.132,0.1662,1.41,1.943e-65
+lam_on,class2_ventral - STN,0.05936,0.01381,0.1049,1.146,0.01064
+tau_on,outside - STN,0.1493,0.1288,0.1698,1.41,2.553e-46
+tau_on,class2_ventral - STN,0.07774,0.02314,0.1323,1.196,0.005261
+duty,outside - STN,-0.0245,-0.03621,-0.01279,0.9451,4.117e-05
+duty,class2_ventral - STN,0.03655,0.005406,0.0677,1.088,0.02144
+A,outside - STN,0.3199,0.2999,0.34,2.089,3.642e-214
+A,class2_ventral - STN,0.1056,0.05214,0.159,1.275,0.0001078

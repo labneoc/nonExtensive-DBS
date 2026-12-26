@@ -1,0 +1,4 @@
+,coef,lo,hi,p
+Intercept,1.378,1.329,1.428,0
+C(group)[T.outside],-0.1208,-0.1441,-0.09762,1.933e-24
+C(group)[T.class2_ventral],0.1468,0.06961,0.2239,0.0001926
