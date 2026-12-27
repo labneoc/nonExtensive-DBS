@@ -1,0 +1,13 @@
+validation on simulated Poisson shot noise: n=48; median log10(T_sim/T_P) = +0.019 [IQR +0.001, +0.034]  (11s)
+25 126s
+50 242s
+75 355s
+100 447s
+125 543s
+150 639s
+175 739s
+200 846s
+225 956s
+250 1044s
+275 1136s
+done 4650 1137s

@@ -1,0 +1,55 @@
+STN recordings: 1416  patients: 46  hemispheres: 92  trajectories: 253
+
+A. Variance decomposition inside STN, y ~ lP + lmua + (1|patient) + (1|hemisphere) + (1|trajectory):
+    y  patient  hemisphere  trajectory  recording
+ qres    0.193       0.006       0.131      0.670
+   lT    0.185       0.013       0.284      0.518
+qglob    0.008       0.000       0.203      0.790
+   lP    0.110       0.113       0.390      0.387
+
+   hemisphere-to-hemisphere agreement of patient medians (n = 46 patients with STN on both sides):
+   qres   Spearman rho(L,R) = 0.201  p = 0.18
+   lT     Spearman rho(L,R) = 0.266  p = 0.074
+   qglob  Spearman rho(L,R) = 0.301  p = 0.042
+   lP     Spearman rho(L,R) = 0.283  p = 0.056
+   qres_adj (power- and MUA-adjusted) rho(L,R) = 0.594  p = 1.4e-05
+   lT_adj   (power- and MUA-adjusted) rho(L,R) = 0.544  p = 9.2e-05
+
+B. Right minus left inside STN, LMM y ~ side + lP + lmua + (1|patient):
+    y       d      lo      hi      p
+ qres -0.0054 -0.0190  0.0083 0.4404
+   lT -0.0039 -0.0173  0.0095 0.5678
+qglob -0.0131 -0.0262 -0.0001 0.0485
+   lP  0.0138 -0.0113  0.0388 0.2815
+ lmua -0.0248 -0.0532  0.0037 0.0876
+
+C. Electrode position inside STN, LMM y ~ electrode + lP + lmua + (1|patient), reference Central:
+{'Central': 482, 'Anterior': 474, 'Medial': 401, 'Lateral': 59}
+   y electrode       d      lo      hi      p
+qres  Anterior  0.0126 -0.0044  0.0296 0.1448
+qres   Lateral  0.0197 -0.0207  0.0600 0.3402
+qres    Medial -0.0074 -0.0249  0.0101 0.4099
+  lT  Anterior -0.0160 -0.0327  0.0007 0.0610
+  lT   Lateral -0.0140 -0.0536  0.0256 0.4879
+  lT    Medial  0.0080 -0.0092  0.0252 0.3617
+  lP  Anterior -0.1224 -0.1521 -0.0927 0.0000
+  lP   Lateral -0.1397 -0.2115 -0.0679 0.0001
+  lP    Medial -0.0501 -0.0814 -0.0188 0.0017
+
+D. STN length traversed by the trajectory vs trajectory medians inside STN:
+   trajectories with >= 2 STN recordings: 249; STN length median 5.0 mm [IQR 4.0-5.0]
+   y     rho  p_rho  slope_per_mm      lo     hi      p
+qres  0.0341 0.5925        0.0011 -0.0080 0.0102 0.8082
+  lT -0.0727 0.2531       -0.0058 -0.0159 0.0043 0.2603
+  lP  0.2676 0.0000        0.0500  0.0297 0.0704 0.0000
+   within-hemisphere percentile rank of the longest-STN track (n = 78 hemispheres; 0.5+ expected under no relation is the mean of uniform ranks): qres 0.650, lT 0.679, power 0.748
+   qres: observed mean rank 0.650; permutation null 0.678 [95% 0.618, 0.739]  two-sided p = 0.362
+   lT: observed mean rank 0.679; permutation null 0.678 [95% 0.618, 0.739]  two-sided p = 0.998
+   lP: observed mean rank 0.748; permutation null 0.678 [95% 0.618, 0.739]  two-sided p = 0.027
+
+E. Leave-one-patient-out affine recalibration of the model predictions (obs ~ a + b*pred learnt on other patients):
+observable  R2_raw  R2_LOPO_recal  slope_all  intercept_all
+        lT   0.043          0.380      0.945         -0.092
+      qres  -0.028          0.446      1.148         -0.046
+     qglob   0.655          0.685      0.888          0.203
+done

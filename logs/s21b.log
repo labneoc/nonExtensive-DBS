@@ -1,0 +1,26 @@
+STN vs outside: 4376 recordings (1416 STN), 46 patients
+
+1. Gain of log T over increasingly rich baselines (LOPO AUC, patient-bootstrap 95% CI)
+   complete cases 4376 (46 patients)
+   Spearman with log T: lP -0.46, lmua -0.32, lNRMS -0.52, lkurt +0.27, slope_300_3000 +0.12, slope_30_300 -0.31, r_hfo +0.07, r_beta +0.18, lfano +0.48, burst_frac +0.51, lcv +0.43
+   power+MUA                                               AUC 0.8779 -> with T 0.9222; gain +0.0443 [+0.0332, +0.0547]
+   + NRMS, kurtosis, aperiodic exponents, band ratios      AUC 0.9081 -> with T 0.9280; gain +0.0199 [+0.0134, +0.0268]
+   + Fano factor, burst fraction, CV                       AUC 0.9160 -> with T 0.9275; gain +0.0116 [+0.0071, +0.0158]
+   LMM log T, STN effect adjusted for all baseline features: -0.0956 [-0.1091, -0.0821] p=1.1e-43
+
+2. STN contrast in log T (LMM, patient intercept, adjusted for log power and log MUA) and AUC gain over power + MUA
+   reference (300-3000 Hz, masked, MUA 4.5 sigma)   n=4376  STN -0.2038 [-0.2199, -0.1878]  gain +0.0443 [+0.0337, +0.0553]
+   broad band 5-5000 Hz                             n=4374  STN -0.2019 [-0.2195, -0.1843]  gain +0.0430 [+0.0320, +0.0535]
+   no saturation handling                           n=4376  STN -0.2283 [-0.2422, -0.2144]  gain +0.0926 [+0.0744, +0.1110]
+   recordings with no saturation                    n=1127  STN -0.1617 [-0.1996, -0.1237]  gain +0.0240 [+0.0124, +0.0382]
+   recordings with no dropouts                      n=4100  STN -0.1958 [-0.2123, -0.1793]  gain +0.0441 [+0.0335, +0.0560]
+   MUA threshold 3.5 sigma                          n=4376  STN -0.2088 [-0.2242, -0.1935]  gain +0.0535 [+0.0416, +0.0661]
+   MUA threshold 5.5 sigma                          n=4376  STN -0.1963 [-0.2127, -0.1798]  gain +0.0368 [+0.0275, +0.0467]
+
+3. Consistency across patients and hemispheres
+   patients    lT    : STN - outside median < 0 in 46 of 46; median difference -0.266 [IQR -0.322, -0.216]; Wilcoxon p=2.8e-14
+   patients    lT_adj: STN - outside median < 0 in 45 of 46; median difference -0.132 [IQR -0.172, -0.096]; Wilcoxon p=5.7e-14
+   hemispheres lT    : STN - outside median < 0 in 91 of 92; median difference -0.266 [IQR -0.333, -0.190]; Wilcoxon p=8.4e-17
+   hemispheres lT_adj: STN - outside median < 0 in 85 of 92; median difference -0.146 [IQR -0.195, -0.089]; Wilcoxon p=6.5e-16
+   within-patient AUC of T alone: median 0.822 [IQR 0.781-0.867], > 0.5 in 46 of 46
+   held-out gain of adding T to power + MUA, per patient: > 0 in 39, = 0 in 1, < 0 in 6 of 46; median +0.027

@@ -1,0 +1,15 @@
+   within hemisphere, STN vs outside qres_adj: rho = 0.551 p = 1.2e-08 (n = 92 hemispheres)
+   within hemisphere, STN vs outside lT_adj: rho = 0.468 p = 2.5e-06 (n = 92 hemispheres)
+Left-right agreement of patient medians (Spearman, 95% CI by patient bootstrap); _adj = residual of y ~ lP + lmua within the group:
+              set        y  n   rho     lo    hi     p
+              STN qres_adj 46 0.594  0.350 0.760 0.000
+              STN   lT_adj 46 0.544  0.301 0.705 0.000
+              STN       lP 46 0.283 -0.020 0.572 0.056
+          outside qres_adj 46 0.354  0.042 0.602 0.016
+          outside   lT_adj 46 0.128 -0.186 0.439 0.398
+          outside       lP 46 0.555  0.316 0.733 0.000
+   class2_ventral qres_adj 16 0.288 -0.241 0.707 0.279
+   class2_ventral   lT_adj 16 0.162 -0.425 0.686 0.549
+   class2_ventral       lP 16 0.038 -0.497 0.563 0.888
+STN minus outside qres_adj 46 0.443    NaN   NaN 0.002
+STN minus outside   lT_adj 46 0.124    NaN   NaN 0.413
