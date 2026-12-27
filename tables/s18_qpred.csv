@@ -1,0 +1,5 @@
+pred,n,r,rho,R2,bias_outside,bias_STN,bias_class2_ventral
+qpred_gamma_1T,4469,0.8439,0.8648,0.09661,0.17,0.18,0.235
+qpred_lognorm_1T,4469,0.8495,0.865,-0.1738,0.21,0.21,0.27
+qpred_gamma_4T,4468,0.7978,0.8231,-0.05759,0.18,0.22,0.295
+qpred_lognorm_4T,4468,0.8022,0.8221,-0.3122,0.22,0.25,0.32

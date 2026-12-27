@@ -1,0 +1,6 @@
+model,LOPO_R2
+Poisson-timing reference T_B (rescaled),0.3619
+rate + amplitude,0.1808
+rate + amplitude + burst stats,0.5902
+T_B + burst stats,0.782
+power + rate,0.1655

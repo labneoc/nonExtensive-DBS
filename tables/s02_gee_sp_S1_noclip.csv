@@ -1,0 +1,12 @@
+,model,OR_per_SD,lo,hi,p
+lP,power,8.619,5.938,12.51,9.357e-30
+lP,power+mua+qres+T,12.32,7.333,20.7,2.388e-21
+lmua,power+mua+qres+T,0.3592,0.2557,0.5045,3.469e-09
+qres,power+mua+qres+T,0.7512,0.5648,0.9992,0.04936
+lT,power+mua+qres+T,0.2166,0.1253,0.3745,4.337e-08
+lP,power+mua+qres,10.64,7.187,15.76,3.681e-32
+lmua,power+mua+qres,0.4405,0.3342,0.5805,5.833e-09
+qres,power+mua+qres,1.488,1.128,1.961,0.004843
+lP,power+mua+T,11.2,6.957,18.04,2.79e-23
+lmua,power+mua+T,0.3483,0.2527,0.4801,1.172e-10
+lT,power+mua+T,0.2937,0.1969,0.4381,1.917e-09

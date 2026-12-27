@@ -1,0 +1,4 @@
+baseline,auc_base,auc_T,gain,lo,hi
+power+MUA,0.8779,0.9222,0.04434,0.03324,0.05474
+"+ NRMS, kurtosis, aperiodic exponents, band ratios",0.9081,0.928,0.01991,0.0134,0.02683
+"+ Fano factor, burst fraction, CV",0.916,0.9275,0.01157,0.007086,0.0158

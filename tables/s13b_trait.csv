@@ -1,0 +1,12 @@
+set,y,n,rho,lo,hi,p
+STN,qres_adj,46,0.5937,0.3498,0.7598,1.367e-05
+STN,lT_adj,46,0.5442,0.3008,0.7045,9.238e-05
+STN,lP,46,0.2834,-0.01993,0.5718,0.05634
+outside,qres_adj,46,0.3537,0.04174,0.602,0.0159
+outside,lT_adj,46,0.1277,-0.1862,0.4385,0.3976
+outside,lP,46,0.555,0.3164,0.7332,6.26e-05
+class2_ventral,qres_adj,16,0.2882,-0.2415,0.7065,0.279
+class2_ventral,lT_adj,16,0.1618,-0.4248,0.6861,0.5495
+class2_ventral,lP,16,0.03824,-0.497,0.5626,0.8882
+STN minus outside,qres_adj,46,0.4426,,,0.002069
+STN minus outside,lT_adj,46,0.1237,,,0.413

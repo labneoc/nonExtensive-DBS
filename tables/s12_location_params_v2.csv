@@ -1,0 +1,6 @@
+features,AUC
+power+mua,0.8779
+power+mua+q_res+T,0.9222
+power+mua+model params,0.9143
+model params alone,0.7312
+power+mua+duty+tau_on,0.8861
